@@ -62,7 +62,12 @@
       { "scenario": "Cleared for Takeoff", "level": 7, "role": "Lookout", "minCPR": 64 },
       { "scenario": "Window of Opportunity", "level": 7, "role": "Looter #1", "minCPR": 75 },
       { "scenario": "Window of Opportunity", "level": 7, "role": "Muscle #2", "minCPR": 75 },
-      { "scenario": "Window of Opportunity", "level": 7, "role": "Engineer", "minCPR": 70 }
+      { "scenario": "Window of Opportunity", "level": 7, "role": "Engineer", "minCPR": 70 },
+      { "scenario": "Caught in the Crossfire", "level": 7, "role": "Sniper #1", "minCPR": 80 },
+      { "scenario": "Caught in the Crossfire", "level": 7, "role": "Enforcer", "minCPR": 80 },
+      { "scenario": "Caught in the Crossfire", "level": 7, "role": "Assassin #1", "minCPR": 80 },
+      { "scenario": "Caught in the Crossfire", "level": 7, "role": "Assassin #2", "minCPR": 80 },
+      { "scenario": "Caught in the Crossfire", "level": 7, "role": "Sniper #2", "minCPR": 80 },
     ],
     "991": [ 
       { "scenario": "Break the Bank", "level": 8, "role": "Thief #1", "minCPR": 50 }
