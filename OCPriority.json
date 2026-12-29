@@ -67,7 +67,7 @@
       { "scenario": "Caught in the Crossfire", "level": 7, "role": "Enforcer", "minCPR": 80 },
       { "scenario": "Caught in the Crossfire", "level": 7, "role": "Assassin #1", "minCPR": 80 },
       { "scenario": "Caught in the Crossfire", "level": 7, "role": "Assassin #2", "minCPR": 80 },
-      { "scenario": "Caught in the Crossfire", "level": 7, "role": "Sniper #2", "minCPR": 80 },
+      { "scenario": "Caught in the Crossfire", "level": 7, "role": "Sniper #2", "minCPR": 80 }
     ],
     "991": [ 
       { "scenario": "Break the Bank", "level": 8, "role": "Thief #1", "minCPR": 50 }
