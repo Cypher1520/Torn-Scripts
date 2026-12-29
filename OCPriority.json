@@ -160,6 +160,14 @@
           "maxHoursBeforeStall": 24
         }
       },
+      "Caught in the Crossfire": {
+        "start": "allow",
+        "selectionOrder": "join-first",
+        "join": {
+          "allow": true,
+          "maxHoursBeforeStall": 24
+        }
+      },
       "Blast from the Past": {
         "start": "allow",
         "selectionOrder": "join-first",
